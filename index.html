@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Try Out Kelas 8</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📚 TRY OUT KELAS 8 SMP</h1>
+
+<p>Pilih Mata Pelajaran</p>
+
+<button onclick="pilihMapel('Matematika')">Matematika</button>
+
+<button onclick="pilihMapel('IPA')">IPA</button>
+
+<button onclick="pilihMapel('IPS')">IPS</button>
+
+<button onclick="pilihMapel('Bahasa Inggris')">Bahasa Inggris</button>
+
+<button onclick="pilihMapel('PPKn')">PPKn</button>
+
+<button onclick="pilihMapel('Informatika')">Informatika</button>
+
+<hr>
+
+<h2 id="mapel"></h2>
+
+<h3 id="pertanyaan"></h3>
+
+<div id="opsi"></div>
+
+<button onclick="cekJawaban()">
+Selanjutnya
+</button>
+
+<h2 id="hasil"></h2>
+
+<div id="pembahasan"></div>
+
+<button onclick="lihatNilai()">
+📊 Lihat Semua Nilai
+</button>
+
+<div id="semuaNilai"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
